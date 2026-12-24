@@ -140,6 +140,8 @@ foreach(_COMPONENT IN LISTS _REQUESTED_COMPONENTS)
     CACHE BOOL "whether ${CMAKE_FIND_PACKAGE_NAME} component ${_COMPONENT} is found" FORCE)
 endforeach()
 
+set_deprecated_components_found(${CMAKE_FIND_PACKAGE_NAME}_FIND_COMPONENTS)
+
 # get installed and requested targets
 set(_OPENTELEMETRY_CPP_TARGETS "")
 get_targets(_REQUESTED_COMPONENTS _OPENTELEMETRY_CPP_TARGETS)

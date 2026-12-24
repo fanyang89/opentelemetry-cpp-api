@@ -4,10 +4,12 @@ This repository is a physically slimmed version of OpenTelemetry C++ that only
 contains the API headers and minimal CMake packaging for installation and
 `find_package`/`pkg-config` integration.
 
+The API headers track [OpenTelemetry C++ v1.30.0](https://github.com/open-telemetry/opentelemetry-cpp/tree/v1.30.0/api/include).
+
 ## Build and install
 
 ```bash
-cmake -S . -B build -DOPENTELEMETRY_INSTALL=ON
+cmake -S . -B build -DOTELCPP_INSTALL=ON
 cmake --build build
 cmake --install build --prefix /your/prefix
 ```
